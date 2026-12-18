@@ -1,0 +1,15 @@
+requirement,test,expected,actual
+R1,T01,invalid-student-id,invalid-student-id
+R1,T02,invalid-time,invalid-time
+R1,T03,invalid-cameras,invalid-cameras
+R2,T04,accepted,accepted
+R2,T05,cameras-busy,cameras-busy
+R2,T06,accepted,accepted
+R3,T07,duplicate-retry,duplicate-retry
+R3,T08,id-conflict,id-conflict
+R3,T09,2,2
+R4,T10,operator-required,operator-required
+R4,T11,accepted,accepted
+R4,T12,extension-limit-exceeded,extension-limit-exceeded
+R4,T13,accepted,accepted
+R5,T14,True,True
